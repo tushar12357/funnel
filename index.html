@@ -1,0 +1,2846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VM Intellect - Transform Your Business with AI & Innovation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background: #0a0a0a !important;
+        }
+
+        body {
+            background: #0a0a0a !important;
+            background-color: #0a0a0a !important;
+            background-image: radial-gradient(circle at 50% 50%, #1a1a1a 0%, #0a0a0a 100%) !important;
+            color: #ffffff;
+            line-height: 1.7;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #ff1a1a;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ff3333;
+        }
+
+        /* Advanced Background Effects */
+        .background-effects {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .neon-particle {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: #ff1a1a;
+            border-radius: 50%;
+            box-shadow: 0 0 20px #ff1a1a, 0 0 40px #ff3333;
+            animation: floatParticle 6s ease-in-out infinite;
+        }
+
+        .grid-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(rgba(255, 26, 26, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 26, 26, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: gridMove 20s linear infinite;
+        }
+
+        @keyframes gridMove {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(50px, 50px); }
+        }
+
+        @keyframes floatParticle {
+            0%, 100% { transform: translateY(0) scale(1) rotate(0deg); opacity: 0.7; }
+            33% { transform: translateY(-40px) scale(1.3) rotate(120deg); opacity: 1; }
+            66% { transform: translateY(-20px) scale(0.8) rotate(240deg); opacity: 0.8; }
+        }
+
+        /* Advanced Navigation */
+        .nav-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(10, 10, 10, 0.98) !important;
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 26, 26, 0.3);
+            padding: 15px 0;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .nav-header::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #ff1a1a, transparent);
+            animation: navGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes navGlow {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+
+        .nav-header.scrolled {
+            transform: translateY(-100%);
+        }
+
+        .nav-header.visible {
+            transform: translateY(0);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 40px;
+        }
+
+        .logo {
+            font-size: 2.4rem;
+            font-weight: 900;
+            color: #ff1a1a;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            position: relative;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        .logo::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #ff1a1a, transparent);
+            animation: logoGlow 2s ease-in-out infinite;
+        }
+
+        @keyframes logoGlow {
+            0%, 100% { box-shadow: 0 0 10px #ff1a1a; }
+            50% { box-shadow: 0 0 25px #ff3333, 0 0 35px #ff1a1a; }
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .nav-item {
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 20px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .nav-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 26, 26, 0.2), transparent);
+            transition: left 0.4s ease;
+        }
+
+        .nav-item:hover::before {
+            left: 100%;
+        }
+
+        .nav-item:hover {
+            background: #ff1a1a;
+            box-shadow: 0 0 20px rgba(255, 26, 26, 0.5);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section - Enhanced */
+        .hero {
+            position: relative;
+            z-index: 10;
+            padding: 220px 20px 120px;
+            text-align: center;
+            max-width: 1400px;
+            margin: 0 auto;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, rgba(10, 10, 10, 0.9), rgba(26, 26, 26, 0.9));
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><polygon fill="%23ff1a1a" fill-opacity="0.05" points="0,0 1000,300 1000,1000 0,700"/></svg>');
+            z-index: -1;
+        }
+
+        .hero-content {
+            animation: heroSlideUp 1s ease-out;
+        }
+
+        @keyframes heroSlideUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero h1 {
+            font-size: 6.2rem;
+            font-weight: 900;
+            margin-bottom: 30px;
+            background: linear-gradient(135deg, #ffffff 0%, #ff1a1a 50%, #ffffff 100%);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradientShift 4s ease-in-out infinite;
+            text-align: center;
+            line-height: 1.1;
+        }
+
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .hero-subtitle {
+            font-size: 1.8rem;
+            color: #d9d9d9;
+            max-width: 1000px;
+            margin: 0 auto 50px;
+            animation: fadeInUp 1.5s ease-out 0.3s both;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin: 50px 0;
+            animation: fadeInUp 1.5s ease-out 0.6s both;
+        }
+
+        .hero-stat {
+            text-align: center;
+        }
+
+        .hero-stat-number {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #ff1a1a;
+            margin-bottom: 5px;
+        }
+
+        .hero-stat-text {
+            font-size: 1.1rem;
+            color: #d9d9d9;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            margin-top: 40px;
+            animation: fadeInUp 1.5s ease-out 0.9s both;
+        }
+
+        /* Enhanced Buttons */
+        .btn {
+            display: inline-block;
+            padding: 18px 45px;
+            background: #ff1a1a;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(255, 26, 26, 0.3);
+            border: 2px solid #ff1a1a;
+        }
+
+        .btn:hover {
+            background: #ff3333;
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 15px 40px rgba(255, 26, 26, 0.6);
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .btn:hover::before {
+            left: 100%;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid #ff1a1a;
+            box-shadow: 0 8px 25px rgba(255, 26, 26, 0.1);
+        }
+
+        .btn-secondary:hover {
+            background: #ff1a1a;
+            box-shadow: 0 15px 40px rgba(255, 26, 26, 0.4);
+        }
+
+        /* Value Proposition Section */
+        .value-prop {
+            padding: 120px 20px;
+            background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+            position: relative;
+        }
+
+        .value-prop::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #ff1a1a, transparent);
+        }
+
+        .value-prop-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 50px;
+            align-items: center;
+        }
+
+        .value-prop-text h2 {
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 30px;
+            background: linear-gradient(135deg, #ffffff, #ff1a1a);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .value-prop-text p {
+            font-size: 1.3rem;
+            color: #d9d9d9;
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .value-prop-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .value-feature {
+            background: rgba(26, 26, 26, 0.8);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 26, 26, 0.2);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .value-feature::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, #ff1a1a, #ff3333);
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+
+        .value-feature:hover::before {
+            transform: scaleX(1);
+        }
+
+        .value-feature:hover {
+            transform: translateY(-10px);
+            border-color: #ff1a1a;
+            box-shadow: 0 20px 40px rgba(255, 26, 26, 0.3);
+        }
+
+        .value-feature-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #ff1a1a;
+        }
+
+        .value-feature h3 {
+            font-size: 1.4rem;
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+
+        .value-feature p {
+            color: #d9d9d9;
+            font-size: 1.1rem;
+        }
+
+        /* Solutions Carousel - Enhanced */
+        .solutions {
+            padding: 120px 20px;
+            background: #0a0a0a;
+            position: relative;
+        }
+
+        .solutions-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #ff1a1a, #ff3333);
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+            animation: badgePulse 3s ease-in-out infinite;
+            box-shadow: 0 5px 15px rgba(255, 26, 26, 0.4);
+        }
+
+        @keyframes badgePulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 5px 15px rgba(255, 26, 26, 0.4); }
+            50% { transform: scale(1.05); box-shadow: 0 8px 25px rgba(255, 26, 26, 0.6); }
+        }
+
+        .solutions-carousel {
+            position: relative;
+            overflow: hidden;
+            padding: 60px 0;
+            mask: linear-gradient(90deg, transparent, white 10%, white 90%, transparent);
+        }
+
+        .carousel-track {
+            display: flex;
+            animation: carouselFlow 40s linear infinite;
+            gap: 30px;
+        }
+
+        .carousel-item {
+            min-width: 380px;
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.9), rgba(10, 10, 10, 0.9));
+            border: 1px solid rgba(255, 26, 26, 0.3);
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .carousel-item::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255, 26, 26, 0.05), transparent);
+            transform: rotate(45deg);
+            transition: all 0.5s ease;
+            opacity: 0;
+        }
+
+        .carousel-item:hover::before {
+            opacity: 1;
+            transform: rotate(45deg) translate(20px, 20px);
+        }
+
+        .carousel-item:hover {
+            transform: translateY(-15px) scale(1.02);
+            border-color: #ff1a1a;
+            box-shadow: 0 25px 50px rgba(255, 26, 26, 0.4);
+        }
+
+        @keyframes carouselFlow {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .carousel-item-icon {
+            font-size: 4rem;
+            margin-bottom: 25px;
+            color: #ff1a1a;
+            animation: iconFloat 3s ease-in-out infinite;
+        }
+
+        @keyframes iconFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .carousel-item h3 {
+            font-size: 1.6rem;
+            color: #ffffff;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .carousel-item ul {
+            list-style: none;
+            text-align: left;
+        }
+
+        .carousel-item ul li {
+            margin-bottom: 12px;
+            color: #d9d9d9;
+            font-size: 1.1rem;
+            position: relative;
+            padding-left: 25px;
+            transition: color 0.3s ease;
+        }
+
+        .carousel-item ul li::before {
+            content: '▸';
+            color: #ff1a1a;
+            position: absolute;
+            left: 0;
+            top: 2px;
+            font-size: 1.2rem;
+        }
+
+        .carousel-item:hover ul li {
+            color: #ffffff;
+        }
+
+        /* AI Technology Showcase */
+        .ai-showcase {
+            padding: 120px 20px;
+            background: linear-gradient(135deg, #1a1a1a, #0a0a0a);
+            position: relative;
+        }
+
+        .ai-showcase::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="1" fill="%23ff1a1a" opacity="0.1"/></svg>') repeat;
+            background-size: 100px 100px;
+            animation: aiPattern 10s linear infinite;
+        }
+
+        @keyframes aiPattern {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(100px, 100px); }
+        }
+
+        .ai-showcase-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .ai-showcase h2 {
+            font-size: 4.2rem;
+            font-weight: 900;
+            margin-bottom: 40px;
+            background: linear-gradient(135deg, #ff1a1a, #ffffff, #ff1a1a);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradientShift 4s ease-in-out infinite;
+        }
+
+        .ai-features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .ai-feature-card {
+            background: rgba(10, 10, 10, 0.8);
+            border: 1px solid rgba(255, 26, 26, 0.3);
+            border-radius: 20px;
+            padding: 40px 30px;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ai-feature-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #ff1a1a, transparent);
+            transform: scaleX(0);
+            transition: transform 0.5s ease;
+        }
+
+        .ai-feature-card:hover::after {
+            transform: scaleX(1);
+        }
+
+        .ai-feature-card:hover {
+            transform: translateY(-12px);
+            border-color: #ff1a1a;
+            box-shadow: 0 30px 60px rgba(255, 26, 26, 0.3);
+        }
+
+        .ai-feature-icon {
+            font-size: 3.5rem;
+            color: #ff1a1a;
+            margin-bottom: 25px;
+            animation: iconPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes iconPulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        /* Industry Focus Section */
+        .industry-focus {
+            padding: 120px 20px;
+            background: #0a0a0a;
+        }
+
+        .industry-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .industry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+
+        .industry-card {
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.8), rgba(10, 10, 10, 0.8));
+            border: 1px solid rgba(255, 26, 26, 0.2);
+            border-radius: 15px;
+            padding: 40px 30px;
+            transition: all 0.4s ease;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .industry-card:hover {
+            transform: translateY(-10px);
+            border-color: #ff1a1a;
+            box-shadow: 0 20px 40px rgba(255, 26, 26, 0.3);
+        }
+
+        .industry-card:hover .industry-icon {
+            animation: bounce 0.6s ease;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .industry-icon {
+            font-size: 3rem;
+            color: #ff1a1a;
+            margin-bottom: 20px;
+        }
+
+        .industry-card h3 {
+            font-size: 1.4rem;
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+
+        .industry-card p {
+            color: #d9d9d9;
+            font-size: 1.1rem;
+        }
+
+        /* Technology Stack */
+        .tech-stack {
+            padding: 120px 20px;
+            background: linear-gradient(135deg, #1a1a1a, #0a0a0a);
+        }
+
+        .tech-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .tech-categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .tech-category {
+            background: rgba(10, 10, 10, 0.8);
+            border: 1px solid rgba(255, 26, 26, 0.3);
+            border-radius: 20px;
+            padding: 40px 30px;
+            transition: all 0.5s ease;
+        }
+
+        .tech-category:hover {
+            border-color: #ff1a1a;
+            box-shadow: 0 15px 30px rgba(255, 26, 26, 0.3);
+        }
+
+        .tech-category h3 {
+            font-size: 1.6rem;
+            color: #ff1a1a;
+            margin-bottom: 25px;
+        }
+
+        .tech-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+        }
+
+        .tech-item {
+            background: rgba(26, 26, 26, 0.6);
+            padding: 15px 10px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            color: #d9d9d9;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+        }
+
+        .tech-item:hover {
+            background: rgba(255, 26, 26, 0.1);
+            border-color: #ff1a1a;
+            color: #ffffff;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            padding: 120px 20px;
+            background: #0a0a0a;
+            position: relative;
+        }
+
+        .pricing-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .pricing-card {
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.9), rgba(10, 10, 10, 0.9));
+            border: 2px solid rgba(255, 26, 26, 0.3);
+            border-radius: 20px;
+            padding: 50px 30px;
+            position: relative;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            overflow: hidden;
+        }
+
+        .pricing-card.featured {
+            border-color: #ff1a1a;
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(255, 26, 26, 0.3);
+        }
+
+        .pricing-card.featured::before {
+            content: 'MOST POPULAR';
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #ff1a1a;
+            color: #ffffff;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: #ff1a1a;
+            box-shadow: 0 30px 60px rgba(255, 26, 26, 0.4);
+        }
+
+        .pricing-card h3 {
+            font-size: 1.8rem;
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+
+        .pricing-price {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #ff1a1a;
+            margin-bottom: 30px;
+        }
+
+        .pricing-features {
+            list-style: none;
+            margin-bottom: 40px;
+        }
+
+        .pricing-features li {
+            padding: 10px 0;
+            color: #d9d9d9;
+            font-size: 1.1rem;
+            border-bottom: 1px solid rgba(255, 26, 26, 0.1);
+        }
+
+        .pricing-features li::before {
+            content: '✓';
+            color: #ff1a1a;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* Case Studies - Enhanced */
+        .case-studies {
+            padding: 120px 20px;
+            background: linear-gradient(135deg, #1a1a1a, #0a0a0a);
+        }
+
+        .case-studies-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .case-studies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .case-study-card {
+            background: rgba(10, 10, 10, 0.9);
+            border: 1px solid rgba(255, 26, 26, 0.3);
+            border-radius: 20px;
+            padding: 40px 30px;
+            transition: all 0.5s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .case-study-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #ff1a1a, #ff3333, #ff1a1a);
+            transform: scaleX(0);
+            transition: transform 0.5s ease;
+        }
+
+        .case-study-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .case-study-card:hover {
+            transform: translateY(-15px);
+            border-color: #ff1a1a;
+            box-shadow: 0 25px 50px rgba(255, 26, 26, 0.3);
+        }
+
+        .case-study-metric {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #ff1a1a;
+            margin-bottom: 15px;
+            animation: countUp 2s ease-out;
+        }
+
+        @keyframes countUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .case-study-card h3 {
+            font-size: 1.5rem;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        .case-study-card p {
+            color: #d9d9d9;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+
+        /* Testimonials - Enhanced */
+        .testimonials {
+            padding: 120px 20px;
+            background: #0a0a0a;
+            position: relative;
+        }
+
+        .testimonials-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .testimonials-slider {
+            position: relative;
+            overflow: hidden;
+            padding: 60px 0;
+            mask: linear-gradient(90deg, transparent, white 15%, white 85%, transparent);
+        }
+
+        .testimonial-track {
+            display: flex;
+            gap: 40px;
+            animation: testimonialFlow 50s linear infinite;
+        }
+
+        .testimonial-card {
+            min-width: 400px;
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.8), rgba(10, 10, 10, 0.8));
+            border: 1px solid rgba(255, 26, 26, 0.3);
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: left;
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            font-size: 6rem;
+            color: #ff1a1a;
+            opacity: 0.3;
+            font-family: serif;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+            border-color: #ff1a1a;
+            box-shadow: 0 20px 40px rgba(255, 26, 26, 0.3);
+        }
+
+        @keyframes testimonialFlow {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .testimonial-content p {
+            color: #d9d9d9;
+            font-style: italic;
+            margin-bottom: 25px;
+            font-size: 1.2rem;
+            line-height: 1.7;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            background: #ff1a1a;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .author-info h4 {
+            color: #ffffff;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+
+        .author-info p {
+            color: #d9d9d9;
+            font-size: 0.9rem;
+        }
+
+        /* Stats Section - Enhanced */
+        .stats {
+            padding: 120px 20px;
+            background: linear-gradient(135deg, #1a1a1a, #0a0a0a);
+            position: relative;
+        }
+
+        .stats::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="0.5" fill="%23ff1a1a" opacity="0.05"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+        }
+
+        .stats-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .stat-card {
+            background: rgba(10, 10, 10, 0.9);
+            border: 1px solid rgba(255, 26, 26, 0.3);
+            border-radius: 20px;
+            padding: 40px 30px;
+            transition: all 0.5s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: radial-gradient(circle, rgba(255, 26, 26, 0.1), transparent);
+            transition: all 0.5s ease;
+            border-radius: 50%;
+        }
+
+        .stat-card:hover::after {
+            width: 300px;
+            height: 300px;
+            top: 0;
+            left: 0;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-12px) scale(1.02);
+            border-color: #ff1a1a;
+            box-shadow: 0 25px 50px rgba(255, 26, 26, 0.4);
+        }
+
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: #ff1a1a;
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 3;
+        }
+
+        .stat-label {
+            color: #ffffff;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 3;
+        }
+
+        .stat-description {
+            color: #d9d9d9;
+            font-size: 1rem;
+            position: relative;
+            z-index: 3;
+        }
+
+        /* Process Section */
+        .process {
+            padding: 120px 20px;
+            background: #0a0a0a;
+        }
+
+        .process-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .process-timeline {
+            position: relative;
+            margin-top: 80px;
+            padding: 0 20px;
+        }
+
+        .process-timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(to bottom, #ff1a1a, #ff3333, #ff1a1a);
+            transform: translateX(-50%);
+        }
+
+        .process-step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 80px;
+            position: relative;
+        }
+
+        .process-step:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .process-step::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            width: 20px;
+            height: 20px;
+            background: #ff1a1a;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            box-shadow: 0 0 20px rgba(255, 26, 26, 0.6);
+            z-index: 2;
+        }
+
+        .process-card {
+            width: 45%;
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.9), rgba(10, 10, 10, 0.9));
+            border: 1px solid rgba(255, 26, 26, 0.3);
+            border-radius: 20px;
+            padding: 40px 30px;
+            transition: all 0.5s ease;
+            position: relative;
+        }
+
+        .process-card:hover {
+            transform: scale(1.05);
+            border-color: #ff1a1a;
+            box-shadow: 0 20px 40px rgba(255, 26, 26, 0.3);
+        }
+
+        .process-number {
+            position: absolute;
+            top: -15px;
+            right: 20px;
+            width: 40px;
+            height: 40px;
+            background: #ff1a1a;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            color: #ffffff;
+        }
+
+        .process-card h3 {
+            font-size: 1.6rem;
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+
+        .process-card p {
+            color: #d9d9d9;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+
+        /* FAQ Section - Enhanced */
+        .faq {
+            padding: 120px 20px;
+            background: linear-gradient(135deg, #1a1a1a, #0a0a0a);
+        }
+
+        .faq-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .faq-list {
+            margin-top: 60px;
+            text-align: left;
+        }
+
+        .faq-item {
+            background: rgba(10, 10, 10, 0.8);
+            border: 1px solid rgba(255, 26, 26, 0.3);
+            border-radius: 15px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: #ff1a1a;
+        }
+
+        .faq-question {
+            padding: 25px 30px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            font-size: 1.2rem;
+            color: #ffffff;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: rgba(255, 26, 26, 0.1);
+        }
+
+        .faq-toggle {
+            font-size: 1.5rem;
+            color: #ff1a1a;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 200px;
+        }
+
+        .faq-answer-content {
+            padding: 0 30px 25px;
+            color: #d9d9d9;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+
+        /* Team Section */
+        .team {
+            padding: 120px 20px;
+            background: #0a0a0a;
+        }
+
+        .team-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .team-card {
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.9), rgba(10, 10, 10, 0.9));
+            border: 1px solid rgba(255, 26, 26, 0.3);
+            border-radius: 20px;
+            padding: 40px 30px;
+            transition: all 0.5s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .team-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 26, 26, 0.1), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .team-card:hover::before {
+            left: 100%;
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            border-color: #ff1a1a;
+            box-shadow: 0 20px 40px rgba(255, 26, 26, 0.3);
+        }
+
+        .team-avatar {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, #ff1a1a, #ff3333);
+            border-radius: 50%;
+            margin: 0 auto 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: #ffffff;
+            position: relative;
+            animation: teamAvatarFloat 3s ease-in-out infinite;
+        }
+
+        @keyframes teamAvatarFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        .team-card h3 {
+            font-size: 1.5rem;
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+
+        .team-role {
+            color: #ff1a1a;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .team-card p {
+            color: #d9d9d9;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        /* Contact Section - Enhanced */
+        .contact {
+            padding: 120px 20px;
+            background: linear-gradient(135deg, #1a1a1a, #0a0a0a);
+            position: relative;
+        }
+
+        .contact::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><polygon fill="%23ff1a1a" fill-opacity="0.03" points="0,1000 500,0 1000,1000"/></svg>');
+            z-index: 1;
+        }
+
+        .contact-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .contact-container {
+            background: rgba(10, 10, 10, 0.95);
+            border: 2px solid rgba(255, 26, 26, 0.3);
+            border-radius: 25px;
+            padding: 60px 50px;
+            backdrop-filter: blur(20px);
+            max-width: 800px;
+            margin: 60px auto 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #ff1a1a, transparent);
+        }
+
+        .contact-form {
+            display: grid;
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .form-group {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 18px 20px;
+            border: 2px solid rgba(255, 26, 26, 0.3);
+            border-radius: 12px;
+            background: rgba(26, 26, 26, 0.8);
+            color: #ffffff;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            font-family: inherit;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: #ff1a1a;
+            box-shadow: 0 0 20px rgba(255, 26, 26, 0.3);
+            background: rgba(26, 26, 26, 1);
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .contact-form .btn {
+            margin-top: 20px;
+            padding: 20px 50px;
+            font-size: 1.2rem;
+        }
+
+        /* Footer */
+        .footer {
+            background: rgba(10, 10, 10, 0.98) !important;
+            border-top: 2px solid rgba(255, 26, 26, 0.3);
+            padding: 80px 20px 40px;
+            position: relative;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #ff1a1a, transparent);
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        .footer-section h3 {
+            font-size: 1.4rem;
+            color: #ff1a1a;
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+
+        .footer-section a,
+        .footer-section p {
+            color: #d9d9d9;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 12px;
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+        }
+
+        .footer-section a:hover {
+            color: #ff1a1a;
+            transform: translateX(5px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 26, 26, 0.2);
+            padding-top: 30px;
+            text-align: center;
+            color: #d9d9d9;
+            font-size: 1rem;
+        }
+
+        /* Section Headers */
+        .section-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .section-header h2 {
+            font-size: 4.2rem;
+            font-weight: 900;
+            margin-bottom: 25px;
+            background: linear-gradient(135deg, #ffffff, #ff1a1a);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section-header p {
+            font-size: 1.4rem;
+            color: #d9d9d9;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-menu { display: none; }
+            
+            .hero h1 { font-size: 4rem; }
+            .hero-subtitle { font-size: 1.4rem; }
+            .hero-stats { flex-direction: column; gap: 30px; }
+            .hero-cta { flex-direction: column; align-items: center; }
+            
+            .section-header h2 { font-size: 3rem; }
+            .section-header p { font-size: 1.2rem; }
+            
+            .carousel-item { min-width: 300px; }
+            .testimonial-card { min-width: 320px; }
+            
+            .process-timeline::before { left: 20px; }
+            .process-step { flex-direction: column !important; }
+            .process-step::before { left: 20px; }
+            .process-card { width: 100%; margin-left: 60px; }
+            
+            .contact-container { padding: 40px 30px; }
+            .form-group { grid-template-columns: 1fr; }
+            
+            .btn { padding: 15px 35px; font-size: 1rem; }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 { font-size: 3rem; }
+            .hero-subtitle { font-size: 1.2rem; }
+            .section-header h2 { font-size: 2.5rem; }
+            .pricing-card.featured { transform: none; }
+            .nav-container { padding: 0 20px; }
+        }
+
+        /* Animation Performance */
+        * {
+            -webkit-transform: translateZ(0);
+            transform: translateZ(0);
+        }
+
+        .carousel-track,
+        .testimonial-track {
+            will-change: transform;
+        }
+
+        /* Loading Animation */
+        .loading {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #0a0a0a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 10000;
+            transition: opacity 0.5s ease;
+        }
+
+        .loading.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .loader {
+            width: 50px;
+            height: 50px;
+            border: 3px solid rgba(255, 26, 26, 0.3);
+            border-top: 3px solid #ff1a1a;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Background Effects -->
+    <div class="background-effects" id="backgroundEffects">
+        <div class="grid-pattern"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav-header" id="navbar">
+        <div class="nav-container">
+            <div class="logo">VM Intellect</div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-item">Home</a>
+                <a href="#value-prop" class="nav-item">Solutions</a>
+                <a href="#ai-showcase" class="nav-item">AI Tech</a>
+                <a href="#industry" class="nav-item">Industries</a>
+                <a href="#pricing" class="nav-item">Pricing</a>
+                <a href="#case-studies" class="nav-item">Results</a>
+                <a href="#testimonials" class="nav-item">Reviews</a>
+                <a href="#team" class="nav-item">Team</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Transform Your Business with AI-Powered Innovation</h1>
+            <p class="hero-subtitle">VM Intellect bridges vision and execution, delivering cutting-edge AI solutions, advanced engineering, and strategic consulting to drive measurable growth and operational excellence across multiple industries.</p>
+            
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="hero-stat-number">500+</div>
+                    <div class="hero-stat-text">Projects Delivered</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number">98%</div>
+                    <div class="hero-stat-text">Success Rate</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number">$2M+</div>
+                    <div class="hero-stat-text">Client Savings</div>
+                </div>
+            </div>
+
+            <div class="hero-cta">
+                <a href="#contact" class="btn">Start Your Transformation</a>
+                <a href="#value-prop" class="btn btn-secondary">Discover Solutions</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition -->
+    <section id="value-prop" class="value-prop">
+        <div class="value-prop-content">
+            <div class="value-prop-text">
+                <div class="badge">🚀 WHY CHOOSE US</div>
+                <h2>End-to-End Business Transformation</h2>
+                <p>We don't just provide technology - we deliver complete business transformation. From AI-powered automation to advanced manufacturing solutions, our integrated approach ensures every solution drives real ROI.</p>
+                <p>Our multi-vertical expertise combines technology innovation, engineering excellence, and strategic consulting to optimize operations, reduce costs, and accelerate growth across your entire organization.</p>
+                <a href="#contact" class="btn" style="margin-top: 30px;">Get Free Consultation</a>
+            </div>
+            
+            <div class="value-prop-features">
+                <div class="value-feature">
+                    <div class="value-feature-icon">🤖</div>
+                    <h3>AI & Automation</h3>
+                    <p>Intelligent systems that work 24/7 to optimize your operations, from customer service to predictive maintenance.</p>
+                </div>
+                <div class="value-feature">
+                    <div class="value-feature-icon">⚙️</div>
+                    <h3>Advanced Engineering</h3>
+                    <p>CAD/CAM/CAE solutions, 3D scanning, and additive manufacturing for rapid product development.</p>
+                </div>
+                <div class="value-feature">
+                    <div class="value-feature-icon">📊</div>
+                    <h3>Data-Driven Insights</h3>
+                    <p>Real-time analytics and predictive models that turn your data into actionable business intelligence.</p>
+                </div>
+                <div class="value-feature">
+                    <div class="value-feature-icon">🎯</div>
+                    <h3>Strategic Consulting</h3>
+                    <p>Expert guidance on digital transformation, process optimization, and technology implementation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Carousel -->
+    <section id="solutions" class="solutions">
+        <div class="solutions-header">
+            <div class="badge">⚙️ COMPREHENSIVE SOLUTIONS</div>
+            <h2>Solutions That Deliver Measurable ROI</h2>
+            <p style="color: #d9d9d9; font-size: 1.3rem; max-width: 900px; margin: 0 auto;">From digital transformation to advanced manufacturing, our solutions are designed to optimize every aspect of your business operations.</p>
+        </div>
+        
+        <div class="solutions-carousel">
+            <div class="carousel-track">
+                <div class="carousel-item">
+                    <div class="carousel-item-icon">🔄</div>
+                    <h3>Digital Transformation</h3>
+                    <ul>
+                        <li>Digital readiness assessments</li>
+                        <li>Enterprise system integration</li>
+                        <li>Predictive analytics platforms</li>
+                        <li>Cloud migration strategies</li>
+                        <li>Process automation</li>
+                    </ul>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-item-icon">🏭</div>
+                    <h3>Smart Manufacturing</h3>
+                    <ul>
+                        <li>IIoT sensor networks</li>
+                        <li>Real-time production monitoring</li>
+                        <li>Predictive maintenance systems</li>
+                        <li>Quality control automation</li>
+                        <li>Supply chain optimization</li>
+                    </ul>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-item-icon">🎨</div>
+                    <h3>Product Development</h3>
+                    <ul>
+                        <li>Advanced CAD/CAM/CAE</li>
+                        <li>3D scanning & reverse engineering</li>
+                        <li>Rapid prototyping</li>
+                        <li>Simulation & testing</li>
+                        <li>Additive manufacturing</li>
+                    </ul>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-item-icon">🤖</div>
+                    <h3>AI Voice Solutions</h3>
+                    <ul>
+                        <li>24/7 customer support agents</li>
+                        <li>Lead qualification systems</li>
+                        <li>Appointment scheduling</li>
+                        <li>Sales pipeline automation</li>
+                        <li>Customer behavior analytics</li>
+                    </ul>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-item-icon">🔬</div>
+                    <h3>Innovation Labs (VIA)</h3>
+                    <ul>
+                        <li>R&D collaboration programs</li>
+                        <li>Technology scouting</li>
+                        <li>Innovation workshops</li>
+                        <li>Future-tech implementation</li>
+                        <li>Patent development support</li>
+                    </ul>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-item-icon">👥</div>
+                    <h3>Workforce Development</h3>
+                    <ul>
+                        <li>Skills gap analysis</li>
+                        <li>Technical training programs</li>
+                        <li>Leadership development</li>
+                        <li>Change management</li>
+                        <li>Performance optimization</li>
+                    </ul>
+                </div>
+                <!-- Duplicate for seamless loop -->
+                <div class="carousel-item">
+                    <div class="carousel-item-icon">🔄</div>
+                    <h3>Digital Transformation</h3>
+                    <ul>
+                        <li>Digital readiness assessments</li>
+                        <li>Enterprise system integration</li>
+                        <li>Predictive analytics platforms</li>
+                        <li>Cloud migration strategies</li>
+                        <li>Process automation</li>
+                    </ul>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-item-icon">🏭</div>
+                    <h3>Smart Manufacturing</h3>
+                    <ul>
+                        <li>IIoT sensor networks</li>
+                        <li>Real-time production monitoring</li>
+                        <li>Predictive maintenance systems</li>
+                        <li>Quality control automation</li>
+                        <li>Supply chain optimization</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 50px;">
+            <p style="color: #d9d9d9; font-size: 1.3rem; margin-bottom: 30px;">
+                <strong style="color: #ff1a1a;">Proven Impact:</strong> Up to 40% cost reduction, 60% faster time-to-market, and 35% increase in operational efficiency.
+            </p>
+            <a href="#case-studies" class="btn">View Success Stories</a>
+        </div>
+    </section>
+
+    <!-- AI Technology Showcase -->
+    <section id="ai-showcase" class="ai-showcase">
+        <div class="ai-showcase-content">
+            <div class="section-header">
+                <div class="badge">🤖 AI TECHNOLOGY</div>
+                <h2>Next-Generation AI Solutions</h2>
+                <p>Harness the power of artificial intelligence to transform customer engagement, automate complex processes, and unlock insights that drive competitive advantage.</p>
+            </div>
+            
+            <div class="ai-features-grid">
+                <div class="ai-feature-card">
+                    <div class="ai-feature-icon">🎙️</div>
+                    <h3>Intelligent Voice Agents</h3>
+                    <p>Human-like AI agents that handle customer interactions, qualify leads, schedule appointments, and provide 24/7 support with natural conversation flow and sentiment analysis.</p>
+                </div>
+                <div class="ai-feature-card">
+                    <div class="ai-feature-icon">🧠</div>
+                    <h3>Machine Learning Analytics</h3>
+                    <p>Advanced ML algorithms that analyze customer behavior, predict trends, optimize pricing strategies, and identify growth opportunities in real-time.</p>
+                </div>
+                <div class="ai-feature-card">
+                    <div class="ai-feature-icon">🔮</div>
+                    <h3>Predictive Intelligence</h3>
+                    <p>Forecast demand, prevent equipment failures, optimize inventory levels, and anticipate market changes with our predictive AI models.</p>
+                </div>
+                <div class="ai-feature-card">
+                    <div class="ai-feature-icon">🚀</div>
+                    <h3>Process Automation</h3>
+                    <p>Intelligent automation that streamlines workflows, reduces manual errors, accelerates decision-making, and frees your team for strategic work.</p>
+                </div>
+                <div class="ai-feature-card">
+                    <div class="ai-feature-icon">💡</div>
+                    <h3>Cognitive Computing</h3>
+                    <p>AI systems that understand context, learn from interactions, and continuously improve performance while integrating seamlessly with existing tools.</p>
+                </div>
+                <div class="ai-feature-card">
+                    <div class="ai-feature-icon">📈</div>
+                    <h3>Business Intelligence AI</h3>
+                    <p>Transform raw data into actionable insights with AI-powered dashboards, automated reporting, and intelligent recommendations for strategic decisions.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 60px;">
+                <p style="color: #d9d9d9; font-size: 1.2rem; margin-bottom: 30px;">
+                    Ready to implement AI that actually drives results? Our solutions integrate with your existing systems and scale with your business.
+                </p>
+                <a href="#contact" class="btn">Explore AI Solutions</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industry Focus -->
+    <section id="industry" class="industry-focus">
+        <div class="industry-content">
+            <div class="section-header">
+                <div class="badge">🏢 INDUSTRY EXPERTISE</div>
+                <h2>Specialized Solutions by Industry</h2>
+                <p>Deep industry knowledge combined with cutting-edge technology to address your unique challenges and opportunities.</p>
+            </div>
+            
+            <div class="industry-grid">
+                <div class="industry-card">
+                    <div class="industry-icon">🏭</div>
+                    <h3>Manufacturing</h3>
+                    <p>Smart factory solutions, predictive maintenance, quality control automation, and supply chain optimization for Industry 4.0 transformation.</p>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">🛒</div>
+                    <h3>Retail & E-commerce</h3>
+                    <p>AI-powered personalization, inventory management, customer analytics, and omnichannel experiences that drive sales and loyalty.</p>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">🏥</div>
+                    <h3>Healthcare</h3>
+                    <p>Patient management systems, diagnostic AI, telemedicine platforms, and workflow optimization for improved patient outcomes.</p>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">🏦</div>
+                    <h3>Financial Services</h3>
+                    <p>Risk management AI, automated compliance, fraud detection, and customer service solutions for modern banking and finance.</p>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">🚚</div>
+                    <h3>Logistics</h3>
+                    <p>Route optimization, warehouse automation, fleet management, and real-time tracking for efficient supply chain operations.</p>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">⚡</div>
+                    <h3>Energy & Utilities</h3>
+                    <p>Grid optimization, predictive maintenance, energy analytics, and smart infrastructure for sustainable operations.</p>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">🎓</div>
+                    <h3>Education</h3>
+                    <p>Learning management systems, student analytics, virtual classrooms, and AI tutoring for enhanced educational outcomes.</p>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">🍽️</div>
+                    <h3>Hospitality</h3>
+                    <p>Guest experience automation, revenue optimization, staff scheduling, and operational intelligence for the hospitality sector.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section id="tech-stack" class="tech-stack">
+        <div class="tech-content">
+            <div class="section-header">
+                <div class="badge">💻 TECHNOLOGY STACK</div>
+                <h2>Cutting-Edge Technologies We Master</h2>
+                <p>Our expertise spans the latest technologies, ensuring your solutions are built on the most advanced and reliable platforms.</p>
+            </div>
+            
+            <div class="tech-categories">
+                <div class="tech-category">
+                    <h3>AI & Machine Learning</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">TensorFlow</div>
+                        <div class="tech-item">PyTorch</div>
+                        <div class="tech-item">OpenAI GPT</div>
+                        <div class="tech-item">Hugging Face</div>
+                        <div class="tech-item">Scikit-learn</div>
+                        <div class="tech-item">Azure ML</div>
+                        <div class="tech-item">AWS SageMaker</div>
+                        <div class="tech-item">Google AI</div>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3>Cloud & Infrastructure</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">AWS</div>
+                        <div class="tech-item">Microsoft Azure</div>
+                        <div class="tech-item">Google Cloud</div>
+                        <div class="tech-item">Kubernetes</div>
+                        <div class="tech-item">Docker</div>
+                        <div class="tech-item">Terraform</div>
+                        <div class="tech-item">Serverless</div>
+                        <div class="tech-item">Microservices</div>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3>Data & Analytics</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">Apache Spark</div>
+                        <div class="tech-item">Elasticsearch</div>
+                        <div class="tech-item">MongoDB</div>
+                        <div class="tech-item">PostgreSQL</div>
+                        <div class="tech-item">Redis</div>
+                        <div class="tech-item">Kafka</div>
+                        <div class="tech-item">Tableau</div>
+                        <div class="tech-item">Power BI</div>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3>Development & Integration</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">Python</div>
+                        <div class="tech-item">Node.js</div>
+                        <div class="tech-item">React</div>
+                        <div class="tech-item">Vue.js</div>
+                        <div class="tech-item">REST APIs</div>
+                        <div class="tech-item">GraphQL</div>
+                        <div class="tech-item">Jenkins</div>
+                        <div class="tech-item">GitHub Actions</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="pricing-content">
+            <div class="section-header">
+                <div class="badge">💰 TRANSPARENT PRICING</div>
+                <h2>Investment Plans That Scale</h2>
+                <p>Choose the perfect plan for your business needs. All plans include ongoing support, updates, and guaranteed ROI within 6 months.</p>
+            </div>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Starter</h3>
+                    <div class="pricing-price">$15K</div>
+                    <ul class="pricing-features">
+                        <li>AI Voice Agent Setup</li>
+                        <li>Basic Analytics Dashboard</li>
+                        <li>Email & Phone Support</li>
+                        <li>Monthly Performance Reports</li>
+                        <li>3-Month Implementation</li>
+                    </ul>
+                    <a href="#contact" class="btn">Get Started</a>
+                </div>
+                
+                <div class="pricing-card featured">
+                    <h3>Professional</h3>
+                    <div class="pricing-price">$45K</div>
+                    <ul class="pricing-features">
+                        <li>Complete AI Solution Suite</li>
+                        <li>Advanced Analytics & ML</li>
+                        <li>Priority Support & Training</li>
+                        <li>Custom Integration</li>
+                        <li>6-Month Implementation</li>
+                        <li>ROI Guarantee</li>
+                    </ul>
+                    <a href="#contact" class="btn">Most Popular</a>
+                </div>
+                
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="pricing-price">Custom</div>
+                    <ul class="pricing-features">
+                        <li>Full Digital Transformation</li>
+                        <li>Multi-Department Integration</li>
+                        <li>Dedicated Success Manager</li>
+                        <li>24/7 Priority Support</li>
+                        <li>Ongoing Optimization</li>
+                        <li>Custom Timeline</li>
+                    </ul>
+                    <a href="#contact" class="btn">Contact Sales</a>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 50px;">
+                <p style="color: #d9d9d9; font-size: 1.2rem;">
+                    <strong style="color: #ff1a1a;">100% Risk-Free:</strong> We guarantee positive ROI within 6 months or your money back. All plans include comprehensive training and support.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section id="case-studies" class="case-studies">
+        <div class="case-studies-content">
+            <div class="section-header">
+                <div class="badge">📊 PROVEN RESULTS</div>
+                <h2>Real Success Stories</h2>
+                <p>See how we've helped businesses across industries achieve remarkable results through our innovative solutions.</p>
+            </div>
+            
+            <div class="case-studies-grid">
+                <div class="case-study-card">
+                    <div class="case-study-metric">45%</div>
+                    <h3>Manufacturing Cost Reduction</h3>
+                    <p>Global automotive manufacturer implemented our IIoT and predictive maintenance solutions, achieving 45% reduction in maintenance costs and 60% decrease in unplanned downtime within 8 months.</p>
+                </div>
+                <div class="case-study-card">
+                    <div class="case-study-metric">$2.3M</div>
+                    <h3>Revenue Increase Through AI</h3>
+                    <p>E-commerce retailer deployed our AI voice agents and customer analytics platform, resulting in $2.3M additional revenue through improved conversion rates and personalized customer experiences.</p>
+                </div>
+                <div class="case-study-card">
+                    <div class="case-study-metric">75%</div>
+                    <h3>Process Automation Success</h3>
+                    <p>Financial services firm automated loan processing using our AI solutions, reducing approval time by 75% while maintaining 99.2% accuracy and improving customer satisfaction scores by 40%.</p>
+                </div>
+                <div class="case-study-card">
+                    <div class="case-study-metric">35%</div>
+                    <h3>Supply Chain Optimization</h3>
+                    <p>Logistics company optimized their delivery network with our AI routing algorithms, achieving 35% faster delivery times and 28% reduction in fuel costs across their entire fleet.</p>
+                </div>
+                <div class="case-study-card">
+                    <div class="case-study-metric">90%</div>
+                    <h3>Customer Service Automation</h3>
+                    <p>Healthcare provider implemented our AI voice system, handling 90% of routine inquiries automatically while reducing wait times from 12 minutes to under 2 minutes.</p>
+                </div>
+                <div class="case-study-card">
+                    <div class="case-study-metric">$1.8M</div>
+                    <h3>Energy Savings Achievement</h3>
+                    <p>Manufacturing facility used our smart energy management system to optimize power consumption, achieving $1.8M in annual savings and reducing carbon footprint by 32%.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 60px;">
+                <p style="color: #d9d9d9; font-size: 1.3rem; margin-bottom: 30px;">
+                    Ready to become our next success story? Let's discuss how we can transform your business.
+                </p>
+                <a href="#contact" class="btn">Schedule Success Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="testimonials-content">
+            <div class="section-header">
+                <div class="badge">⭐ CLIENT TESTIMONIALS</div>
+                <h2>What Industry Leaders Say</h2>
+                <p>Don't just take our word for it - hear from executives who have transformed their businesses with our solutions.</p>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-track">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"VM Intellect transformed our entire customer service operation. Their AI voice agents handle 95% of inquiries flawlessly, saving us $500K annually while improving customer satisfaction by 60%. The ROI was evident within 3 months."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SJ</div>
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>CEO, TechFlow Solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The predictive maintenance system VM Intellect implemented has revolutionized our manufacturing operations. We've reduced equipment downtime by 70% and maintenance costs by $2M annually. Their expertise is unmatched."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MR</div>
+                            <div class="author-info">
+                                <h4>Michael Rodriguez</h4>
+                                <p>COO, Industrial Dynamics</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Working with VM Intellect was a game-changer for our digital transformation. Their AI analytics platform identified $3M in cost savings opportunities we never knew existed. The implementation was seamless and results immediate."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">EB</div>
+                            <div class="author-info">
+                                <h4>Emily Brooks</h4>
+                                <p>CTO, RetailMax Corporation</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"VM Intellect's engineering solutions accelerated our product development by 50%. Their team's expertise in CAD/CAM and additive manufacturing helped us bring innovative products to market ahead of schedule."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">DL</div>
+                            <div class="author-info">
+                                <h4>David Liu</h4>
+                                <p>VP Engineering, InnovaTech</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The supply chain optimization system delivered results beyond our expectations. We've improved delivery times by 40% and reduced logistics costs by $1.5M annually. VM Intellect truly understands operational excellence."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AL</div>
+                            <div class="author-info">
+                                <h4>Amanda Lee</h4>
+                                <p>Director of Operations, LogiCorp</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Duplicate for seamless loop -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"VM Intellect transformed our entire customer service operation. Their AI voice agents handle 95% of inquiries flawlessly, saving us $500K annually while improving customer satisfaction by 60%. The ROI was evident within 3 months."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SJ</div>
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>CEO, TechFlow Solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats">
+        <div class="stats-content">
+            <div class="section-header">
+                <div class="badge">📈 OUR IMPACT</div>
+                <h2>Numbers That Speak Volumes</h2>
+                <p>Over a decade of delivering measurable results across industries, helping businesses achieve unprecedented growth and efficiency.</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Projects Completed</div>
+                    <div class="stat-description">Successfully delivered solutions across 50+ industries</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">$50M+</div>
+                    <div class="stat-label">Client Cost Savings</div>
+                    <div class="stat-description">Cumulative savings generated for our clients</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Project Success Rate</div>
+                    <div class="stat-description">On-time, on-budget delivery with guaranteed ROI</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">45%</div>
+                    <div class="stat-label">Average Cost Reduction</div>
+                    <div class="stat-description">Typical operational cost savings achieved</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">60%</div>
+                    <div class="stat-label">Efficiency Improvement</div>
+                    <div class="stat-description">Average productivity gains across implementations</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">AI System Uptime</div>
+                    <div class="stat-description">Continuous operation with 99.9% reliability</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="process">
+        <div class="process-content">
+            <div class="section-header">
+                <div class="badge">🔄 OUR METHODOLOGY</div>
+                <h2>Proven Transformation Process</h2>
+                <p>Our systematic approach ensures successful implementation and maximum ROI for every project, backed by industry best practices.</p>
+            </div>
+            
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="process-card">
+                        <div class="process-number">1</div>
+                        <h3>Discovery & Assessment</h3>
+                        <p>Comprehensive analysis of your current operations, technology stack, and business objectives. We identify pain points, opportunities, and create a detailed roadmap for transformation.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="process-card">
+                        <div class="process-number">2</div>
+                        <h3>Solution Design</h3>
+                        <p>Custom solution architecture tailored to your specific needs. We design scalable systems that integrate seamlessly with existing infrastructure while preparing for future growth.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="process-card">
+                        <div class="process-number">3</div>
+                        <h3>Rapid Prototyping</h3>
+                        <p>Quick proof-of-concept development to validate solutions and demonstrate value. This allows for early feedback and ensures the final system meets all requirements perfectly.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="process-card">
+                        <div class="process-number">4</div>
+                        <h3>Implementation & Training</h3>
+                        <p>Systematic deployment with comprehensive team training. We ensure smooth transition with minimal disruption to operations while maximizing user adoption and system utilization.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="process-card">
+                        <div class="process-number">5</div>
+                        <h3>Optimization & Scaling</h3>
+                        <p>Continuous monitoring and refinement based on real-world performance data. We optimize systems for peak efficiency and plan for expansion as your business grows.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="faq-content">
+            <div class="section-header">
+                <div class="badge">❓ FREQUENTLY ASKED</div>
+                <h2>Common Questions Answered</h2>
+                <p>Everything you need to know about working with VM Intellect and our transformation solutions.</p>
+            </div>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What industries do you specialize in?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            We serve multiple verticals including manufacturing, retail, healthcare, financial services, logistics, energy, education, and hospitality. Our solutions are customized for each industry's specific challenges and regulatory requirements.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        How do your AI voice agents work?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Our AI voice agents use advanced natural language processing to handle customer interactions 24/7. They can qualify leads, schedule appointments, answer queries, and escalate complex issues to human agents when needed, all while learning from each interaction.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What kind of ROI can we expect?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Our clients typically see 25-45% cost reduction and 35-60% efficiency improvements within 6 months. We guarantee positive ROI within this timeframe or provide additional optimization at no cost.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        How long does implementation typically take?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Implementation timelines vary by project scope: Basic AI solutions (2-4 months), Comprehensive transformation (4-8 months), Enterprise-wide deployment (6-12 months). We provide detailed timelines during the discovery phase.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Do you provide ongoing support?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes, all our solutions include comprehensive ongoing support, regular system updates, performance monitoring, and continuous optimization. We offer different support tiers based on your needs.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Can your solutions integrate with existing systems?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Absolutely. Our solutions are designed for seamless integration with existing ERP, CRM, and other business systems. We use standard APIs and protocols to ensure compatibility and data continuity.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What makes VM Intellect different from competitors?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Our multi-vertical expertise, end-to-end approach, and guaranteed ROI set us apart. We combine AI, engineering, and strategic consulting in a single partnership, ensuring holistic business transformation rather than point solutions.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Do you offer training for our team?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes, comprehensive training is included in all our packages. We provide technical training, user workshops, change management support, and ongoing educational resources to ensure maximum system utilization.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="team-content">
+            <div class="section-header">
+                <div class="badge">👥 EXPERT TEAM</div>
+                <h2>Meet Our Innovation Leaders</h2>
+                <p>World-class experts from top technology companies and research institutions, united by the mission to drive your business forward.</p>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-avatar">👨‍💼</div>
+                    <h3>Dr. Sarah Chen</h3>
+                    <div class="team-role">Chief Technology Officer</div>
+                    <p>Former Google AI researcher with 15+ years in machine learning and enterprise AI. Ph.D. in Computer Science from MIT. Leads our AI strategy and innovation initiatives.</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">👩‍💻</div>
+                    <h3>Michael Rodriguez</h3>
+                    <div class="team-role">Head of Engineering Solutions</div>
+                    <p>25 years in manufacturing and product development. Former Boeing engineer specializing in CAD/CAM systems and additive manufacturing technologies.</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">👨‍🔬</div>
+                    <h3>Dr. Emily Johnson</h3>
+                    <div class="team-role">AI Research Director</div>
+                    <p>Former Microsoft researcher focused on natural language processing and conversational AI. Ph.D. in Computational Linguistics from Stanford University.</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">👩‍💼</div>
+                    <h3>David Park</h3>
+                    <div class="team-role">Solutions Architect</div>
+                    <p>Enterprise systems integration expert with 20+ years at IBM and Accenture. Specializes in digital transformation and cloud architecture for Fortune 500 companies.</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">👨‍💻</div>
+                    <h3>Lisa Thompson</h3>
+                    <div class="team-role">Customer Success Director</div>
+                    <p>15 years in customer success and project management. Ensures seamless implementation and maximum value realization for all client engagements.</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">👩‍🔧</div>
+                    <h3>James Wilson</h3>
+                    <div class="team-role">IoT & Manufacturing Lead</div>
+                    <p>Industrial automation expert with deep knowledge in IIoT, predictive maintenance, and smart manufacturing. Former Siemens principal engineer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-content">
+            <div class="section-header">
+                <div class="badge">🚀 START YOUR TRANSFORMATION</div>
+                <h2>Ready to Transform Your Business?</h2>
+                <p>Get a free consultation with our experts. We'll analyze your current operations and show you exactly how our solutions can drive growth and efficiency.</p>
+            </div>
+            
+            <div class="contact-container">
+                <p style="color: #d9d9d9; margin-bottom: 40px; font-size: 1.2rem;">
+                    <strong style="color: #ff1a1a;">Free Strategy Session Includes:</strong><br>
+                    ✓ Current state assessment<br>
+                    ✓ ROI projections and timeline<br>
+                    ✓ Custom solution recommendations<br>
+                    ✓ Implementation roadmap
+                </p>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" name="firstName" placeholder="First Name *" required>
+                        <input type="text" name="lastName" placeholder="Last Name *" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Business Email *" required>
+                        <input type="tel" name="phone" placeholder="Phone Number *" required>
+                    </div>
+                    <input type="text" name="company" placeholder="Company Name *" required>
+                    <input type="text" name="position" placeholder="Your Position *" required>
+                    <textarea name="message" placeholder="Tell us about your business challenges and goals..." rows="5"></textarea>
+                    <button type="submit" class="btn">Schedule Free Consultation</button>
+                </form>
+                
+                <div style="margin-top: 40px; padding-top: 30px; border-top: 1px solid rgba(255, 26, 26, 0.2);">
+                    <p style="color: #d9d9d9; margin-bottom: 20px;"><strong>Prefer to talk directly?</strong></p>
+                    <p style="color: #ff1a1a; font-size: 1.3rem; font-weight: 600;">📞 +1 (555) 123-4567</p>
+                    <p style="color: #ff1a1a; font-size: 1.3rem; font-weight: 600;">✉️ solutions@vmintelect.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <a href="#value-prop">About VM Intellect</a>
+                    <a href="#solutions">Our Solutions</a>
+                    <a href="#case-studies">Success Stories</a>
+                    <a href="#team">Leadership Team</a>
+                    <a href="#contact">Careers</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <a href="#ai-showcase">AI Solutions</a>
+                    <a href="#solutions">Digital Transformation</a>
+                    <a href="#solutions">Smart Manufacturing</a>
+                    <a href="#solutions">Engineering Services</a>
+                    <a href="#pricing">Consulting</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Industries</h3>
+                    <a href="#industry">Manufacturing</a>
+                    <a href="#industry">Retail & E-commerce</a>
+                    <a href="#industry">Healthcare</a>
+                    <a href="#industry">Financial Services</a>
+                    <a href="#industry">Logistics</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <a href="#case-studies">Case Studies</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="#tech-stack">Technology Stack</a>
+                    <a href="#process">Implementation Process</a>
+                    <a href="#contact">Support</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>📧 solutions@vmintelect.com</p>
+                    <p>📞 +1 (555) 123-4567</p>
+                    <p>🏢 Innovation Center<br>San Francisco, CA</p>
+                    <div style="margin-top: 20px;">
+                        <a href="#" style="display: inline-block; margin-right: 15px;">LinkedIn</a>
+                        <a href="#" style="display: inline-block; margin-right: 15px;">Twitter</a>
+                        <a href="#" style="display: inline-block;">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 VM Intellect. All rights reserved. | Privacy Policy | Terms of Service | Cookie Policy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Loading Screen
+        window.addEventListener('load', () => {
+            const loading = document.getElementById('loading');
+            setTimeout(() => {
+                loading.classList.add('hidden');
+            }, 1000);
+        });
+
+        // Enhanced Background Effects
+        function createNeonParticle() {
+            const particle = document.createElement('div');
+            particle.className = 'neon-particle';
+            particle.style.left = Math.random() * 100 + 'vw';
+            particle.style.top = Math.random() * 100 + 'vh';
+            particle.style.animationDelay = Math.random() * 3 + 's';
+            particle.style.animationDuration = (3 + Math.random() * 4) + 's';
+            
+            const hue = Math.random() > 0.7 ? 'rgba(255, 26, 26, 0.8)' : 'rgba(255, 51, 51, 0.6)';
+            particle.style.background = hue;
+            particle.style.boxShadow = `0 0 20px ${hue}, 0 0 40px ${hue}`;
+            
+            document.getElementById('backgroundEffects').appendChild(particle);
+            setTimeout(() => particle.remove(), 8000);
+        }
+
+        setInterval(createNeonParticle, 300);
+
+        // Advanced Navigation
+        let lastScroll = 0;
+        let ticking = false;
+
+        function updateNavigation() {
+            const currentScroll = window.pageYOffset;
+            const nav = document.getElementById('navbar');
+            
+            if (currentScroll > lastScroll && currentScroll > 150) {
+                nav.classList.remove('visible');
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+                nav.classList.add('visible');
+            }
+            
+            lastScroll = currentScroll;
+            ticking = false;
+        }
+
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                requestAnimationFrame(updateNavigation);
+                ticking = true;
+            }
+        });
+
+        // Smooth Scrolling with Offset
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetElement = document.getElementById(targetId);
+                
+                if (targetElement) {
+                    const offsetTop = targetElement.offsetTop - 100;
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Enhanced FAQ Toggle
+        document.querySelectorAll('.faq-item').forEach(item => {
+            const question = item.querySelector('.faq-question');
+            const answer = item.querySelector('.faq-answer');
+            
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                
+                // Close all other FAQ items
+                document.querySelectorAll('.faq-item').forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.classList.remove('active');
+                    }
+                });
+                
+                // Toggle current item
+                item.classList.toggle('active', !isActive);
+            });
+        });
+
+        // Contact Form Handler
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const button = this.querySelector('.btn');
+            const originalText = button.textContent;
+            
+            button.textContent = 'Submitting...';
+            button.style.background = '#666';
+            
+            // Simulate form submission
+            setTimeout(() => {
+                button.textContent = 'Message Sent! We\'ll Contact You Soon';
+                button.style.background = '#28a745';
+                
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.style.background = '#ff1a1a';
+                    this.reset();
+                }, 3000);
+            }, 1500);
+        });
+
+        // Intersection Observer for Animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px 0px -100px 0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationPlayState = 'running';
+                    entry.target.classList.add('animate-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe animated elements
+        document.querySelectorAll('.carousel-item, .ai-feature-card, .case-study-card, .testimonial-card, .stat-card, .team-card').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Dynamic Counter Animation
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stat-number, .case-study-metric, .hero-stat-number');
+            
+            counters.forEach(counter => {
+                const target = parseInt(counter.textContent.replace(/[^0-9]/g, ''));
+                const duration = 2000;
+                const step = target / (duration / 16);
+                let current = 0;
+                
+                const timer = setInterval(() => {
+                    current += step;
+                    if (current >= target) {
+                        current = target;
+                        clearInterval(timer);
+                    }
+                    
+                    const original = counter.textContent;
+                    const suffix = original.replace(/[0-9]/g, '');
+                    counter.textContent = Math.floor(current) + suffix.replace(/[0-9]/g, '');
+                }, 16);
+            });
+        }
+
+        // Trigger counter animation when stats section is visible
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        });
+
+        const statsSection = document.getElementById('stats');
+        if (statsSection) {
+            statsObserver.observe(statsSection);
+        }
+
+        // Hover Effects for Cards
+        document.querySelectorAll('.carousel-item, .ai-feature-card, .case-study-card, .pricing-card, .team-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = this.style.transform.replace('scale(1)', 'scale(1.02)');
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = this.style.transform.replace('scale(1.02)', 'scale(1)');
+            });
+        });
+
+        // Parallax Effect for Hero
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero');
+            if (hero && scrolled < window.innerHeight) {
+                hero.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+
+        // Preload Critical Resources
+        function preloadImages() {
+            const imageUrls = [
+                'https://source.unsplash.com/random/1920x1080/?futuristic',
+                'https://source.unsplash.com/random/1920x1080/?artificial-intelligence'
+            ];
+            
+            imageUrls.forEach(url => {
+                const img = new Image();
+                img.src = url;
+            });
+        }
+
+        preloadImages();
+
+        // Performance Monitoring
+        window.addEventListener('load', () => {
+            if ('performance' in window) {
+                const loadTime = window.performance.timing.loadEventEnd - window.performance.timing.navigationStart;
+                console.log(`Page load time: ${loadTime}ms`);
+            }
+        });
+
+        // Error Handling
+        window.addEventListener('error', (e) => {
+            console.error('Runtime error:', e.error);
+        });
+
+        // Force GHL Background Override
+        document.addEventListener('DOMContentLoaded', () => {
+            const style = document.createElement('style');
+            style.textContent = `
+                body, html, .ghl-container, .ghl-section, .ghl-row, .ghl-column {
+                    background: #0a0a0a !important;
+                    background-color: #0a0a0a !important;
+                    background-image: radial-gradient(circle at 50% 50%, #1a1a1a 0%, #0a0a0a 100%) !important;
+                }
+            `;
+            document.head.appendChild(style);
+            
+            // Apply styles directly
+            document.body.style.setProperty('background', '#0a0a0a', 'important');
+            document.body.style.setProperty('background-color', '#0a0a0a', 'important');
+            document.documentElement.style.setProperty('background', '#0a0a0a', 'important');
+        });
+    </script>
+</body>
+</html>
